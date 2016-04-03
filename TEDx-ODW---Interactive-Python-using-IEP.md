@@ -9,3 +9,12 @@ https://bitbucket.org/iep-project/iep
 https://bitbucket.org/iep-project/iep/wiki/Creating_tools
 
 https://codegeekz.com/best-python-ide-for-developers/
+
+http://www.pyzo.org/about_pyzo.html
+
+http://www.pyzo.org/packages.html#packages
+
+https://pypi.python.org/pypi/pyzolib
+
+http://www.scipy.org/stackspec.html#stackspec
+
